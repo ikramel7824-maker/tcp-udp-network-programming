@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Compiled executables
+/client_tcp
+/serveur_tcp
+/client_udp
+/serveur_udp
